@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.908,C:\Users\New User\Downloads\plugins\Astros\StarboxC\RndStarC.cbproj=C:\Users\New User\Downloads\Lab1\RndStarC.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.370,C:\Users\New User\Downloads\plugins\Astros\StarboxC\RndStarC.cbproj=C:\Users\New User\Downloads\TeorOCM\Lab1\RndStarC.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.801,C:\Users\New User\Downloads\plugins\Astros\StarboxC\RndStarC.cbproj=C:\Users\New User\Downloads\plugins\Astros\StarboxC\RndStarC.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.170,C:\Users\New User\Downloads\Lab1\RndStarC.cbproj=C:\Users\New User\Downloads\Lab1\RndStarC.cbproj</Transaction>
+  </Transactions>
+</BorlandProject>

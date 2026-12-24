@@ -1,0 +1,5 @@
+"sysinit.o"
+".\\Win64x\\Debug\\fcNetScene.o"
+".\\Win64x\\Debug\\fcNetTable.o"
+".\\Win64x\\Debug\\uContainers.o"
+".\\Win64x\\Debug\\TetraVorC.o"

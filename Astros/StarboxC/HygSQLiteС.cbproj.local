@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.004,C:\Users\New User\Downloads\TeorOCM\Lab3\HygSQLiteС.cbproj=C:\Users\New User\Downloads\plugins\Astros\StarboxC\HygSQLiteС.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.712,C:\Users\New User\Downloads\TeorOCM\Lab3\HygSQLiteС.cbproj=C:\Users\New User\Downloads\TeorOCM\Lab3\HygSQLiteС.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.051,C:\Users\New User\Downloads\plugins\Astros\StarboxC\HygSQLiteС.cbproj=C:\Users\New User\Downloads\plugins\Astros\StarboxC\HygSQLiteС.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.213,C:\Users\New User\Downloads\plugins\Astros\StarboxC\HygSQLiteС.cbproj=C:\Users\New User\Downloads\TeorOCM\Lab3\HygSQLiteС.cbproj</Transaction>
+  </Transactions>
+</BorlandProject>

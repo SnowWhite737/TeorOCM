@@ -1,0 +1,72 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{9164AF8A-55F5-489C-A0AE-0034D6BE1D60}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Astros\StarboxC\HygViewerC_ru.cbproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Astros\StarboxC\HygSQLiteС.cbproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Astros\StarboxC\RndStarC.cbproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Astros\StarboxC\TetraVorC.cbproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="HygViewerC_ru">
+        <MSBuild Projects="Astros\StarboxC\HygViewerC_ru.cbproj"/>
+    </Target>
+    <Target Name="HygViewerC_ru:Clean">
+        <MSBuild Projects="Astros\StarboxC\HygViewerC_ru.cbproj" Targets="Clean"/>
+    </Target>
+    <Target Name="HygViewerC_ru:Make">
+        <MSBuild Projects="Astros\StarboxC\HygViewerC_ru.cbproj" Targets="Make"/>
+    </Target>
+    <Target Name="HygSQLiteС">
+        <MSBuild Projects="Astros\StarboxC\HygSQLiteС.cbproj"/>
+    </Target>
+    <Target Name="HygSQLiteС:Clean">
+        <MSBuild Projects="Astros\StarboxC\HygSQLiteС.cbproj" Targets="Clean"/>
+    </Target>
+    <Target Name="HygSQLiteС:Make">
+        <MSBuild Projects="Astros\StarboxC\HygSQLiteС.cbproj" Targets="Make"/>
+    </Target>
+    <Target Name="RndStarC">
+        <MSBuild Projects="Astros\StarboxC\RndStarC.cbproj"/>
+    </Target>
+    <Target Name="RndStarC:Clean">
+        <MSBuild Projects="Astros\StarboxC\RndStarC.cbproj" Targets="Clean"/>
+    </Target>
+    <Target Name="RndStarC:Make">
+        <MSBuild Projects="Astros\StarboxC\RndStarC.cbproj" Targets="Make"/>
+    </Target>
+    <Target Name="TetraVorC">
+        <MSBuild Projects="Astros\StarboxC\TetraVorC.cbproj"/>
+    </Target>
+    <Target Name="TetraVorC:Clean">
+        <MSBuild Projects="Astros\StarboxC\TetraVorC.cbproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TetraVorC:Make">
+        <MSBuild Projects="Astros\StarboxC\TetraVorC.cbproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="HygViewerC_ru;HygSQLiteС;RndStarC;TetraVorC"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="HygViewerC_ru:Clean;HygSQLiteС:Clean;RndStarC:Clean;TetraVorC:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="HygViewerC_ru:Make;HygSQLiteС:Make;RndStarC:Make;TetraVorC:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

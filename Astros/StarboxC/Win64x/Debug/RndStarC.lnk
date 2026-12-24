@@ -1,0 +1,4 @@
+"sysinit.o"
+".\\Win64x\\Debug\\RndStarC.o"
+".\\Win64x\\Debug\\fcRndStars.o"
+".\\Win64x\\Debug\\uContainers.o"
